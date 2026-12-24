@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/Okeanos/asdf-butane/compare/v1.3.0...v1.4.0) (2026-12-24)
+
+
+### Features
+
+* pin actions ([d4cf996](https://github.com/Okeanos/asdf-butane/commit/d4cf9961044d42c2309a4512d279dfcff23f8b87))
+
 ## [1.3.0](https://github.com/Okeanos/asdf-butane/compare/v1.2.1...v1.3.0) (2026-05-15)
 
 
